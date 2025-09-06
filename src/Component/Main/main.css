@@ -1,0 +1,56 @@
+.main{
+    padding: 100px 200px;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    
+    align-items: center;
+    background: url('../../../public/تصميم\ بدون\ عنوان.png') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.main h2{
+    color: #fff;
+}
+
+.main h2 span{
+    color: #4e9eff;
+    font-size: 3em;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.main-btn{
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+}
+
+.main-btn :hover{
+    background-color: #0a49f6;
+    transform: scale(1.1);
+}
+
+
+.social-icon a{
+    color: #fff;
+    font-size: 1.7em;
+    padding-right: 30px;
+}
+
+.social-icon a:hover{
+    color: #4e9eff;
+    transform: scale(1.2);
+    transition: 0.5s ease;
+}
